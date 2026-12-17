@@ -688,6 +688,10 @@ h5 {
 }
 .items img {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
   transition: opacity 0.8s, transform 0.6s ease-in-out;
 }
 .items img:hover {
@@ -1446,6 +1450,167 @@ label {
 
   .emailWidth img {
     width: 375px;
+  }
+}
+
+/* Image Lightbox (lifted from 2-Photo-Portfolio) */
+@media screen and (min-width: 601px) {
+  .lightbox-trigger {
+    cursor: zoom-in;
+  }
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem;
+  touch-action: none;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+}
+
+.lightbox.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 0.25s ease, visibility 0s linear 0s;
+}
+
+.lightbox.is-single .lightbox-img {
+  cursor: default;
+}
+
+.lightbox.is-single .lightbox-nav {
+  display: none;
+}
+
+.lightbox-img {
+  max-width: calc(100vw - 11rem);
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.15s ease;
+}
+
+.lightbox-img.is-loading {
+  opacity: 0;
+  transition: none;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 2rem;
+  right: 2.2rem;
+  background: transparent;
+  border: none;
+  padding: 0.5rem;
+  color: #fff;
+  cursor: pointer;
+  z-index: 1001;
+  opacity: 0.65;
+  outline: none;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.lightbox-close:focus-visible {
+  opacity: 1;
+  transform: scale(1.12);
+}
+
+@media (hover: hover) {
+  .lightbox-close:hover {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.lightbox-close svg {
+  display: block;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 0.75rem 0.5rem;
+  color: #fff;
+  cursor: pointer;
+  z-index: 1001;
+  opacity: 0.65;
+  outline: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.lightbox-nav:focus-visible {
+  opacity: 1;
+  transform: translateY(-50%) scale(1.08);
+}
+
+@media (hover: hover) {
+  .lightbox-nav:hover {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.08);
+  }
+}
+
+.lightbox-nav svg {
+  display: block;
+}
+
+.lightbox-prev {
+  left: 2.2rem;
+}
+
+.lightbox-next {
+  right: 2.2rem;
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+  .lightbox {
+    padding: 1.5rem;
+  }
+
+  .lightbox-img {
+    max-width: calc(100vw - 8rem);
+  }
+
+  .lightbox-close {
+    top: 1.25rem;
+    right: 1.25rem;
+  }
+
+  .lightbox-prev {
+    left: 1.25rem;
+  }
+
+  .lightbox-next {
+    right: 1.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox,
+  .lightbox-img,
+  .lightbox-close,
+  .lightbox-nav {
+    transition: none;
   }
 }
 /*# sourceMappingURL=input.css.map */

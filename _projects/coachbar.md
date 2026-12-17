@@ -4,7 +4,7 @@ title: "Coachbar Brand"
 client: "Coachbar"
 role: "Art Director & Brand Designer"
 year: 2026
-order: 1
+order: 2
 categories: ["Featured", "brand", "print"]
 cover_image: "/img/coachbar-hero.jpg"
 cover_alt: "Coachbar brand identity cover image"

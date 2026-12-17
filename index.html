@@ -34,7 +34,7 @@ nav: work
   {% for project in sorted_projects %}
     <a class="items {% for cat in project.categories %}{{ cat }} {% endfor %}" href="{{ project.url | relative_url }}">
       <h3>{{ project.title }}</h3>
-      <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}">
+      <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}"{% if project.thumbnail_position %} style="object-position: {{ project.thumbnail_position }};"{% endif %}>
     </a>
   {% endfor %}
 </section>

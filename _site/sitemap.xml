@@ -1,69 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://pcl.design/about.html</loc>
+    <loc>http://localhost:4000/about.html</loc>
   </url>
   <url>
-    <loc>https://pcl.design/colophon.html</loc>
+    <loc>http://localhost:4000/colophon.html</loc>
   </url>
   <url>
-    <loc>https://pcl.design/contact.html</loc>
+    <loc>http://localhost:4000/contact.html</loc>
   </url>
   <url>
-    <loc>https://pcl.design/</loc>
+    <loc>http://localhost:4000/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/resources.html</loc>
+    <loc>http://localhost:4000/resources.html</loc>
   </url>
   <url>
-    <loc>https://pcl.design/3d-letters/</loc>
+    <loc>http://localhost:4000/3d-letters/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/ApparelMagic/</loc>
+    <loc>http://localhost:4000/ApparelMagic/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/OT-app/</loc>
+    <loc>http://localhost:4000/OT-app/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/OT-pizza/</loc>
+    <loc>http://localhost:4000/OT-pizza/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/aldino/</loc>
+    <loc>http://localhost:4000/aldino/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/ascent/</loc>
+    <loc>http://localhost:4000/ascent/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/astro/</loc>
+    <loc>http://localhost:4000/astro/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/banana/</loc>
+    <loc>http://localhost:4000/banana/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/c-explore/</loc>
+    <loc>http://localhost:4000/c-explore/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/cin7/</loc>
+    <loc>http://localhost:4000/cin7/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/coachbar/</loc>
+    <loc>http://localhost:4000/coachbar/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/combinati/</loc>
+    <loc>http://localhost:4000/combinati/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/corpen/</loc>
+    <loc>http://localhost:4000/corpen/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/dorm/</loc>
+    <loc>http://localhost:4000/dorm/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/harrypotter/</loc>
+    <loc>http://localhost:4000/harrypotter/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/niaw/</loc>
+    <loc>http://localhost:4000/jamie/</loc>
   </url>
   <url>
-    <loc>https://pcl.design/wedding-invites/</loc>
+    <loc>http://localhost:4000/niaw/</loc>
+  </url>
+  <url>
+    <loc>http://localhost:4000/wedding-invites/</loc>
   </url>
 </urlset>

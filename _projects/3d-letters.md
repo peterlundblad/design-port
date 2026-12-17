@@ -5,7 +5,7 @@ subtitle: "36 Days of Type Exploration"
 role: "Art Director & 3D Artist"
 year: 2024
 order: 16
-categories: ["Featured", "type", "motion"]
+categories: ["type", "motion"]
 cover_image: "/img/3d-hero.webp"
 cover_alt: "3D rendering of transparent letters"
 thumbnail: "/img/3D-w.webp"

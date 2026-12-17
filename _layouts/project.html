@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<div class="gradient">
+<div class="gradient project-page">
   {% include nav.html %}
 
   <!-- HERO & METADATA SECTION -->
@@ -134,8 +134,10 @@ layout: default
     {% unless project.url == page.url %}
       <a class="items show" href="{{ project.url | relative_url }}">
         <h3>{{ project.title }}</h3>
-        <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}">
+        <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}"{% if project.thumbnail_position %} style="object-position: {{ project.thumbnail_position }};"{% endif %}>
       </a>
     {% endunless %}
   {% endfor %}
 </section>
+
+<script src="{{ '/js/lightbox.js' | relative_url }}" defer></script>
