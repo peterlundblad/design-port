@@ -87,9 +87,9 @@ layout: default
 
     <!-- FULLBLEED SHOWCASE ASSETS -->
     {% if page.fullbleed %}
-      <section class="fullbleed">
+      <section class="fullbleed{% if page.fullbleed_class %} {{ page.fullbleed_class }}{% endif %}">
         {% for item in page.fullbleed %}
-          <div class="imgCapt">
+          <div class="imgCapt{% if item.class %} {{ item.class }}{% endif %}">
             <img src="{{ item.image | relative_url }}" alt="{{ item.caption | default: page.title }}">
             {% if item.caption %}<figcaption class="figWhite">{{ item.caption }}</figcaption>{% endif %}
           </div>
@@ -129,14 +129,12 @@ layout: default
 
 <!-- DYNAMIC BOTTOM PORTFOLIO GRID -->
 <section class="grid">
-  {% assign sorted_projects = site.projects | sort: "order" %}
-  {% for project in sorted_projects %}
-    {% unless project.url == page.url %}
-      <a class="items show" href="{{ project.url | relative_url }}">
-        <h3>{{ project.title }}</h3>
-        <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}"{% if project.thumbnail_position %} style="object-position: {{ project.thumbnail_position }};"{% endif %}>
-      </a>
-    {% endunless %}
+  {% assign other_projects = site.projects | where_exp: "p", "p.url != page.url" | sort: "order" %}
+  {% for project in other_projects limit: 16 %}
+    <a class="items show" href="{{ project.url | relative_url }}">
+      <h3>{{ project.title }}</h3>
+      <img src="{{ project.thumbnail | default: project.cover_image | relative_url }}" alt="{{ project.thumbnail_alt | default: project.title }}"{% if project.thumbnail_position %} style="object-position: {{ project.thumbnail_position }};"{% endif %}>
+    </a>
   {% endfor %}
 </section>
 

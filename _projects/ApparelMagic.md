@@ -25,6 +25,7 @@ gallery:
   - image: "/img/AM-img3.jpg"
     caption: "Early Explorations"
 
+fullbleed_class: "noShadow"
 fullbleed:
   - image: "/img/AM-fullscreen_img4.png"
     caption: "Homepage Hero Content"
