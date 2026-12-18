@@ -412,6 +412,20 @@ body {
   max-width: 710px;
   margin: 0 auto;
 }
+.index-hero .index-subhead {
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 24px auto 28px auto;
+  color: #666b7a;
+  background-color: transparent;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+  letter-spacing: normal;
+  display: block;
+  width: auto;
+}
 .highlight {
   color: #72C0A0;
 }
@@ -1345,6 +1359,10 @@ label {
   }
   .index-hero h1 {
     padding: 20px 0 10px 0;
+  }
+  .index-subhead {
+    font-size: 16px;
+    margin: 12px auto 20px auto;
   }
   .hero img {
     border-radius: 0;
